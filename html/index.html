@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio</title>
+
+  <link rel="icon" href="../img/favicon.png">
+
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/main.css">
+
+  <script defer src="../js/common.js"></script>
+
+</head>
+<body>
+
+<div id="wrap">
+
+  <!-- 메인 -->
+  <section id="main" class="screen active">
+    <nav class="main-menu">
+      <a href="#profile" data-goto="profile">Start</a>
+      <a href="#profile" data-goto="profile">About</a>
+      <a href="#project" data-goto="project">Project</a>
+      <a href="#quit" data-goto="quit">Quit</a>
+    </nav>
+
+    <div class="loading-overlay">
+      <div class="loading-bar" role="progressbar" aria-label="페이지를 불러오는 중">
+        <div class="loading-bar__fill"></div>
+      </div>
+      <p>now loading...</p>
+    </div>
+  </section>
+
+  <!-- 프로필 -->
+  <section id="profile" class="screen">
+    <button class="next-btn" type="button" data-goto="project" aria-label="프로젝트 화면으로 이동">
+      <img src="../img/bt_01.svg" alt="버튼">
+    </button>
+  </section>
+
+  <!-- 프로젝트 선택 -->
+  <section id="project" class="screen" aria-label="Project Select">
+    <div class="project-gallery">
+      <button class="project-card" type="button" data-title="ORB LENS Branding Design" data-goto="project-orb">
+        <img src="../img/Project_01.png" alt="ORB LENS">
+      </button>
+
+      <button class="project-card" type="button" data-title="SEA LIFE BUSAN Web Renewal" data-goto="project-sea">
+        <img src="../img/Project_02.png" alt="SEA LIFE Busan">
+      </button>
+      
+      <button class="project-card" type="button" data-title="LUSH Web Renewal" data-goto="project-lush">
+        <img src="../img/Project_03.png" alt="LUSH">
+      </button>
+      
+      <button class="project-card" type="button" data-title="AMASVIN Season Promotion" data-goto="project-amasvin">
+        <img src="../img/Project_04.png" alt="AMASVIN">
+      </button>
+    </div>
+
+    <button class="project-arrow project-arrow--prev" type="button" data-move="-1" aria-label="이전 프로젝트">
+      <img src="../img/bt_02.svg" alt="">
+    </button>
+    <button class="project-arrow project-arrow--next" type="button" data-move="1" aria-label="다음 프로젝트">
+      <img src="../img/bt_03.svg" alt="">
+    </button>
+
+    <p class="project-title" aria-live="polite"></p>
+  </section>
+
+  <!-- 프로젝트 상세 -->
+  <section id="project-orb" class="screen project-detail project-detail--orb">
+    <div class="project-detail__content">
+      <a href="https://xooxeng.github.io/orb-lens-design/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Design</a>
+      <a href="https://xooxeng.github.io/orb-lens/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Web Page</a>
+    </div>
+
+    <button class="back-btn" type="button" data-goto="project">Back</button>
+    <button class="detail-next-btn" type="button" data-goto="quit">Next</button>
+  </section>
+
+  <section id="project-sea" class="screen project-detail project-detail--sea">
+    <div class="project-detail__content">
+      <a href="https://xooxeng.github.io/sea-life-busan-design/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Design</a>
+      <a href="https://xooxeng.github.io/sea-life-busan-renewal/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Web Page</a>
+    </div>
+
+    <button class="back-btn" type="button" data-goto="project">Back</button>
+    <button class="detail-next-btn" type="button" data-goto="quit">Next</button>
+  </section>
+
+  <section id="project-lush" class="screen project-detail project-detail--lush">
+    <div class="project-detail__content">
+      <a href="https://xooxeng.github.io/lush-design/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Design</a>
+      <a href="https://gcha8178-ctrl.github.io/lush/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Web Page</a>
+    </div>
+
+    <button class="back-btn" type="button" data-goto="project">Back</button>
+    <button class="detail-next-btn" type="button" data-goto="quit">Next</button>
+  </section>
+
+  <section id="project-amasvin" class="screen project-detail project-detail--amasvin">
+    <div class="project-detail__content">
+      <a href="https://xooxeng.github.io/amasvin-design/" target="_blank" rel="noopener"><span>▶︎</span> &nbsp;Design</a>
+    </div>
+
+    <button class="back-btn" type="button" data-goto="project">Back</button>
+    <button class="detail-next-btn" type="button" data-goto="quit">Next</button>
+  </section>
+
+  <!-- 종료 준비 -->
+  <section id="quit" class="screen" aria-label="ready">
+    <button class="next-btn" type="button" data-goto="end" aria-label="마지막 화면으로 이동">
+      <img src="../img/bt_01.svg" alt="버튼">
+    </button>
+  </section>
+
+  <!-- 엔딩 -->
+  <section id="end" class="screen" aria-label="Thank you for viewing"></section>
+
+</div><!--#wrap-->
+
+<div class="cursor-ring" aria-hidden="true"></div>
+
+</body>
+
+</html>
